@@ -50,6 +50,7 @@ The table below outlines leading enterprise SaaS platforms in the Sales AI space
 | 🎯 **[Attention](https://www.attention.tech/)** | AI sales assistant that record calls, updates CRM fields automatically, and deploys 30 post-call coaching agents. | **$49/user/month** (Standard) | **14-day free trial** (Full features) | **$65 Million** Valuation ($8M ARR) |
 | 📩 **[Lavender](https://www.lavender.ai/)** | AI email assistant scoring cold emails, recommending real-time improvements, and boosting reply rates. | **$29/user/month** (Individual) | **Free Forever tier** (5 scores/mo) & 14-day trial | **$50 Million** Valuation ($6M ARR) |
 | 📝 **[Scratchpad](https://www.scratchpad.com/)** | Sales workspace streamlining CRM data entry, pipeline updates, and deal notes sync. | **$19/user/month** (Pro plan) | **Free Forever plan** (100 syncs/mo) & 14-day Pro trial | **$40 Million** Valuation ($5M ARR) |
+| 🚀 **[Autotouch AI](https://www.autotouch.ai/)** | AI-first sales engagement platform combining Research Tables, 5-provider verified email/mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line AI-native parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP server. | **$299/month** (Starter, 1 seat, 5,000 credits) | 50 free credits + live homepage demo | Early-stage startup (Founded June 2024) |
 
 ---
 
